@@ -12,12 +12,27 @@ A lightweight open-source browser extension and local Node.js bridge for SOCKS5 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Node.js 20+](https://img.shields.io/badge/Node.js-20%2B-brightgreen.svg)](https://nodejs.org/)
 
-[Quick start](#quick-start) · [How it works](#how-it-works) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Bahasa Indonesia](README.id.md)
+[Quick start](#quick-start) · [How it works](#how-it-works) · [Compatibility](docs/COMPATIBILITY.md) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Bahasa Indonesia](README.id.md)
 
 </div>
 
 > [!IMPORTANT]
 > Chrome/Brave do **not** natively support username/password authentication to SOCKS5 servers. SockPilot requires a **local companion bridge** while in use. It changes the Chromium browser's proxy settings, **not** the operating system's proxy settings.
+
+## Project status
+
+SockPilot is a community-maintained, pre-stable project. The current source version is **1.1.0**; a tagged GitHub release has not yet been published. The automated test suite is available through CI, while manual browser/provider validation remains pending.
+
+| Need | SockPilot | System-wide VPN |
+| --- | --- | --- |
+| Authenticated SOCKS5 for browser HTTP/HTTPS | Yes, via local bridge | Depends on implementation |
+| Changes to OS networking | Not required | Typically required |
+| Routing other applications or UDP | Not supported comprehensively | Depends on implementation |
+| Guaranteed anonymity or leak prevention | Not provided | Depends on implementation |
+
+Start with the [compatibility and community testing guide](docs/COMPATIBILITY.md), or review the [release checklist](docs/RELEASE_CHECKLIST.md) to see what remains before a formal release.
+
+Found a bug or tested a new browser/provider combination? [Share a sanitized report](https://github.com/Vluuuu/sockpilot/issues/new/choose). Contributions and reproducible compatibility results are welcome.
 
 ## Features
 
