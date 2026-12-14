@@ -4,6 +4,14 @@
 
 > **Penting:** Brave/Chromium tidak mendukung username/password SOCKS5 secara langsung. Extension **harus** digunakan bersama bridge lokal. Bridge tidak memasang VPN atau mengubah konfigurasi jaringan komputer.
 
+## Status proyek dan kompatibilitas
+
+SockPilot masih dalam tahap pengembangan awal. Versi kode saat ini adalah **1.1.0**; rilis resmi bertag di GitHub belum diterbitkan. Pengujian otomatis tersedia melalui CI, tetapi pengujian manual berbagai browser dan provider masih perlu diselesaikan.
+
+Lihat [panduan kompatibilitas dan pengujian komunitas](docs/COMPATIBILITY.md) serta [checklist rilis](docs/RELEASE_CHECKLIST.md) untuk mengetahui cakupan pengujian dan pekerjaan yang masih tersisa.
+
+Jika kamu menemukan masalah atau berhasil menguji kombinasi browser dan provider baru, silakan [laporkan melalui GitHub Issues](https://github.com/Vluuuu/sockpilot/issues/new/choose). Sertakan versi OS, browser, Node.js, versi atau commit SockPilot, dan langkah reproduksi. Jangan menyertakan kredensial proxy, pairing key, atau data sensitif.
+
 ## Persyaratan
 
 - Windows 10/11 dan Brave (browser Chromium lain mungkin kompatibel, belum semua diuji).
